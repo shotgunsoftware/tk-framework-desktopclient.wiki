@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.6
+**2019-Dec-06**
+
+Use pure python implementation of the vendors to avoid pre-compile binary failures
+
 # v0.0.5
 **2019-Dec-04**
 
@@ -26,6 +31,8 @@ Specify ssl context at WebSocket connection creation
 
 # v0.0.1
 Initial release.
+
+
 
 
 
