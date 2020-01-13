@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.8
+**2020-Jan-13**
+
+Shotgun the Submit for Review banner when displaying the Create download page.
+
 # v0.0.7
 **2019-Dec-10**
 
@@ -36,6 +41,8 @@ Specify ssl context at WebSocket connection creation
 
 # v0.0.1
 Initial release.
+
+
 
 
 
