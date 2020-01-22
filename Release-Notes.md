@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.9
+**2020-Jan-22**
+
+Unset Shotgun Desktop bootstrap environment variables before starting Shotgun Create
+
 # v0.0.8
 **2020-Jan-13**
 
@@ -41,6 +46,8 @@ Specify ssl context at WebSocket connection creation
 
 # v0.0.1
 Initial release.
+
+
 
 
 
